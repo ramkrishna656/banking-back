@@ -48,6 +48,60 @@ accountSchema.methods.getBalance = async function(session = null) {
 }
 ```
 
+
+# Banking Backend
+
+A backend API for a banking application built with **Node.js, Express.js, and MongoDB**.
+
+The application follows a **double-entry ledger architecture** for handling account balances and transactions. Instead of storing a mutable balance directly on an account, the current balance is derived from successful debit and credit ledger entries.
+
+## 🚀 Features
+
+- User authentication and authorization
+- Secure password hashing with bcrypt
+- JWT-based authentication
+- Cookie-based session handling
+- Bank account management
+- Money transfer and transaction processing
+- Double-entry ledger architecture
+- Dynamic account balance calculation
+- MongoDB database integration using Mongoose
+- Email functionality using Nodemailer
+- Environment variable support with dotenv
+- Development support with Nodemon
+
+## 🛠️ Tech Stack
+
+- **Runtime:** Node.js
+- **Backend:** Express.js
+- **Database:** MongoDB
+- **ODM:** Mongoose
+- **Authentication:** JWT
+- **Password Security:** bcryptjs
+- **Email:** Nodemailer
+- **Environment Config:** dotenv
+- **Development:** Nodemon
+
+## 📁 Project Structure
+
+```text
+banking-back/
+│
+├── src/
+│   ├── app.js
+│   ├── controller/
+│   ├── db/
+│   │   ├── db.js
+│   │   └── models/
+│   ├── routes/
+│   ├── middleware/
+│   └── services/
+│
+├── server.js
+├── package.json
+├── package-lock.json
+├── .env
+└── README.md
 ---
 
 ### Why is it designed this way? (Security & Compliance)
