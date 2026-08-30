@@ -1,0 +1,32 @@
+{
+  "name": "banking",
+  "version": "1.0.0",
+  "description": "bank-backend",
+  "homepage": "https://github.com/ramkrishna656/banking-back#readme",
+  "bugs": {
+    "url": "https://github.com/ramkrishna656/banking-back/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ramkrishna656/banking-back.git"
+  },
+  "license": "ISC",
+  "author": "ram",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.9.1",
+    "nodemailer": "^9.0.5",
+    "nodemon": "^3.1.14"
+  }
+}

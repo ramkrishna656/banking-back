@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "jetro": {
+      "type": "stdio",
+      "command": "C:\\Users\\biswa\\.jetro\\runtime\\node-win32-x64.exe",
+      "args": [
+        "C:\\Users\\biswa\\.jetro\\mcp-server\\index.js"
+      ],
+      "env": {
+        "JET_WORKSPACE": "c:\\Users\\biswa\\OneDrive\\Desktop\\Banking",
+        "JET_API_URL": "https://api.jetro.ai",
+        "PATH": "C:\\Users\\biswa\\.jetro\\runtime;c:\\Users\\biswa\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\MinGW\\bin;C:\\Users\\biswa\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Program Files\\Microsoft VS Code\\bin;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\Git\\cmd;C:\\Program Files\\Git\\mingw64\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\dotnet\\;C:\\Users\\biswa\\AppData\\Local\\nvm;C:\\nvm4w\\nodejs;C:\\Program Files\\nodejs\\;C:\\Program Files\\Docker\\Docker\\resources\\bin;C:\\Program Files\\Amazon\\AWSCLIV2\\;C:\\Program Files\\PuTTY\\;C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\;C:\\Users\\biswa\\AppData\\Local\\Programs\\Python\\Launcher\\;C:\\Users\\biswa\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\biswa\\AppData\\Local\\JetBrains\\Toolbox\\scripts;C:\\Users\\biswa\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\biswa\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;C:\\Program Files\\nodejs;C:\\Users\\biswa\\AppData\\Local\\nvm;C:\\nvm4w\\nodejs;C:\\Users\\biswa\\AppData\\Roaming\\npm;C:\\Program Files\\PostgreSQL\\18\\bin;C:\\Users\\biswa\\AppData\\Local\\Programs\\Ollama;C:\\Users\\biswa\\.local\\bin;C:\\Users\\biswa\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\Program Files\\Java\\jdk-26.0.2\\bin"
+      }
+    }
+  }
+}
